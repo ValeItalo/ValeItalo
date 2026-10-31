@@ -5,13 +5,14 @@
 <p align="center">
   Java · Spring Boot · Angular · TypeScript<br/>
   APIs REST · Testes Automatizados · DevOps<br/>
+  <a href="https://valeitalo.dev"><strong>Portfólio</strong></a> ·
   <a href="https://www.linkedin.com/in/italo-vale">LinkedIn</a> ·
   <a href="mailto:italo.vale@hotmail.com">E-mail</a>
 </p>
 
 ## Ítalo 👨🏽‍💻
 
-Desenvolvedor Full Stack, com mais de 3 anos de experiência em desenvolvimento de software e quase 10 anos em suporte técnico e help desk. Trabalho principalmente com Java, Spring Boot e Angular, desenvolvendo APIs, interfaces e automações, com experiência em sistemas corporativos, análise de falhas e resolução de problemas em produção.
+Desenvolvedor Full Stack, com mais de 3 anos de experiência em desenvolvimento de software e quase 10 anos em suporte técnico e help desk. Trabalho principalmente com Java, Spring Boot e Angular, desenvolvendo APIs, interfaces e automações em sistemas corporativos, da sustentação de sistemas legados em Java 8 ao desenvolvimento com tecnologias mais recentes.
 
 ## 🚀 Projetos
 
@@ -78,18 +79,9 @@ Desenvolvedor Full Stack, com mais de 3 anos de experiência em desenvolvimento 
 ## 💼 Experiência profissional
 
 **Desenvolvedor Full Stack / DevOps Júnior** · Vivo (Telefônica Brasil)  
-Diretoria de Transformação Digital · Mar/2023 – Ago/2026  
-Estágio até a efetivação em Nov/2024.
+Diretoria de Transformação Digital · Mar/2023 – Ago/2026 (estágio até Nov/2024)
 
-Atuação em desenvolvimento, sustentação, automação e integração de sistemas corporativos, com participação desde o alinhamento de regras de negócio até o suporte às aplicações em produção.
-
-- Desenvolvimento e evolução de automações com Java e Selenium.
-- Implementação e sustentação de APIs REST e microsserviços Java.
-- Desenvolvimento de telas, componentes, formulários, tabelas e dashboards em Angular.
-- Manipulação de dados relacionais e não relacionais com SQL Server e MongoDB.
-- Uso de Docker, Rancher e pipelines CI/CD com GitLab.
-- Levantamento e validação de regras de negócio com áreas envolvidas.
-- Apoio técnico a desenvolvedores de empresas parceiras e mentoria de estagiários.
+Desenvolvimento, sustentação e automação de sistemas corporativos: microsserviços e APIs REST em Java, telas e dashboards em Angular, automações com Selenium, Docker e pipelines GitLab CI/CD. Mais detalhes no [portfólio](https://valeitalo.dev).
 
 ## 🎓 Formação
 
