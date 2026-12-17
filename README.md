@@ -5,12 +5,12 @@
 <p align="center">
   Java · Spring Boot · Angular · TypeScript<br/>
   APIs REST · Testes Automatizados · DevOps<br/>
-  <a href="https://valeitalo.dev"><strong>Portfólio</strong></a> ·
+  <a href="https://valeitalo.dev"><strong>Portfólio (valeitalo.dev)</strong></a> ·
   <a href="https://www.linkedin.com/in/italo-vale">LinkedIn</a> ·
   <a href="mailto:italo.vale@hotmail.com">E-mail</a>
 </p>
 
-## Ítalo 👨🏽‍💻
+### Ítalo Assunção Batista de Oliveira Vale (Ítalo Vale) 👨🏽‍💻
 
 Desenvolvedor Full Stack, com mais de 3 anos de experiência em desenvolvimento de software e quase 10 anos em suporte técnico e help desk. Trabalho principalmente com Java, Spring Boot e Angular, desenvolvendo APIs, interfaces e automações em sistemas corporativos, da sustentação de sistemas legados em Java 8 ao desenvolvimento com tecnologias mais recentes.
 
@@ -81,7 +81,7 @@ Desenvolvedor Full Stack, com mais de 3 anos de experiência em desenvolvimento 
 **Desenvolvedor Full Stack / DevOps Júnior** · Vivo (Telefônica Brasil)  
 Diretoria de Transformação Digital · Mar/2023 – Ago/2026 (estágio até Nov/2024)
 
-Desenvolvimento, sustentação e automação de sistemas corporativos: microsserviços e APIs REST em Java, telas e dashboards em Angular, automações com Selenium, Docker e pipelines GitLab CI/CD. Mais detalhes no [portfólio](https://valeitalo.dev).
+Desenvolvimento, sustentação e automação de sistemas corporativos: microsserviços e APIs REST em Java, telas e dashboards em Angular, automações com Selenium, Docker e pipelines GitLab CI/CD. Mais detalhes no portfólio [valeitalo.dev](https://valeitalo.dev).
 
 ## 🎓 Formação
 
