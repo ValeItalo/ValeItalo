@@ -41,6 +41,30 @@ Desenvolvedor Full Stack, com mais de 3 anos de experiência em desenvolvimento 
   </tr>
 </table>
 
+### Consórcio Platform - Gestão de consórcios e apuração auditável (2026)
+
+<table>
+  <tr>
+    <td width="40%" valign="middle" align="center">
+      <a href="https://consorcio-platform-lab.netlify.app">
+        <img src="assets/consorcio-platform.png" alt="Prévia do Consórcio Platform" width="100%">
+      </a>
+    </td>
+    <td width="60%" valign="middle">
+      <p>Plataforma full stack em Java 21 e Angular 19 para gestão de grupos de consórcio e apuração de assembleias por sorteio transparente, determinística e auditável.</p>
+      <strong>Destaques técnicos</strong>
+      <ul>
+        <li>Construído com Spec-Driven Development (SDD) e TDD, com rastreabilidade completa (PRD → Spec → Testes → Código).</li>
+        <li>Domínio puro em Java 21 + Spring Boot 3 validado via ArchUnit, snapshots imutáveis e verificação de reprodutibilidade.</li>
+        <li>61 testes automatizados (57 JUnit 5/ArchUnit + 4 Angular), Flyway, RFC 7807 (<code>ProblemDetail</code>) e JaCoCo no CI.</li>
+        <li>Front-end em Angular 19 (standalone + signals) publicado no Netlify integrado à API REST no Render.</li>
+      </ul>
+      <p><a href="https://consorcio-platform-lab.netlify.app"><strong>Ver demo online →</strong></a><br/>
+      <a href="https://github.com/ValeItalo/consorcio-platform">Ver projeto e documentação →</a></p>
+    </td>
+  </tr>
+</table>
+
 ### Foody Order Tracker - Rastreamento de pedidos (2026)
 
 <table>
@@ -62,6 +86,29 @@ Desenvolvedor Full Stack, com mais de 3 anos de experiência em desenvolvimento 
         <li>Flyway para versionamento do esquema do banco.</li>
       </ul>
       <a href="https://github.com/ValeItalo/foody-order-tracker"><strong>Ver projeto e documentação →</strong></a>
+    </td>
+  </tr>
+</table>
+
+### Sonhador - Jogo 2D de ação e defesa em PWA (2026)
+
+<table>
+  <tr>
+    <td width="40%" valign="middle" align="center">
+      <a href="https://sonhador.valeitalo.dev/">
+        <img src="assets/sonhador.jpg" alt="Prévia do jogo Sonhador" width="100%">
+      </a>
+    </td>
+    <td width="60%" valign="middle">
+      <p>Jogo 2D de ação e defesa em visão 3/4 desenvolvido em TypeScript e Phaser 3, jogável no navegador e instalável como PWA no celular com suporte offline.</p>
+      <strong>Destaques técnicos</strong>
+      <ul>
+        <li>Arquitetura de jogo em TypeScript + Phaser 3 com ondas progressivas, upgrade de torres e pathfinding em labirinto.</li>
+        <li>PWA instalável no Android (manifest, Service Worker, modo offline, tela cheia horizontal e controles multi-touch).</li>
+        <li>Renderização 2× HiDPI (2560×1440) com Web Audio procedural, 3 trilhas musicais e mixer individual salvo.</li>
+        <li>Minigames integrados (memória e quebra-cabeça com cronômetro e recordes) e build otimizado com Vite.</li>
+      </ul>
+      <p><a href="https://sonhador.valeitalo.dev/"><strong>Jogar online (navegador / PWA) →</strong></a></p>
     </td>
   </tr>
 </table>
@@ -122,7 +169,7 @@ Desenvolvimento, sustentação e automação de sistemas corporativos: microsser
 | Back-end | Java 8/17/21, Spring Boot, APIs REST, microsserviços |
 | Front-end | Angular, TypeScript, RxJS, HTML, CSS/SCSS, Bootstrap |
 | Dados | SQL Server, MySQL, MongoDB, SQLite |
-| Testes e qualidade | JUnit, Mockito, testes de integração, JaCoCo, SpotBugs |
+| Testes e qualidade | JUnit, Mockito, ArchUnit, testes de integração, JaCoCo, SpotBugs |
 | DevOps | Git, GitLab CI/CD, Docker, Rancher, Harbor, Linux |
 | Automação | Playwright, Selenium, RPA, Camunda Modeler (BPMN) |
 | Tecnologias complementares | React, Vite, Material UI |
