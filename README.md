@@ -16,6 +16,31 @@ Desenvolvedor Full Stack, com mais de 3 anos de experiência em desenvolvimento 
 
 ## 🚀 Projetos
 
+### Legacy Automation Auto-Heal - Automação resiliente com IA sob demanda (2026)
+
+<table>
+  <tr>
+    <td width="40%" valign="middle" align="center">
+      <a href="https://github.com/ValeItalo/legacy-automation-auto-heal">
+        <img src="assets/legacy-automation-auto-heal.png" alt="Prévia do Legacy Automation Auto-Heal" width="100%">
+      </a>
+    </td>
+    <td width="60%" valign="middle">
+      <p>Processo automatizado full stack em Java 21 e Angular para sistemas web legados sem API: quando uma mudança silenciosa no HTML quebra um seletor, a própria automação diagnostica o erro, valida o novo seletor no DOM real e abre o ajuste em uma branch Git isolada para revisão humana.</p>
+      <strong>Destaques técnicos</strong>
+      <ul>
+        <li>Java 21, Spring Boot 3, Spring Security, JWT e Playwright com seletores externalizados em <code>selectors.yml</code>.</li>
+        <li>IA apenas como plano B (Gemini ou Ollama local) usando <code>ariaSnapshot</code> enxuto, sem custo de tokens no caminho feliz.</li>
+        <li>Validação determinística obrigatória (1 elemento visível + confiança &gt;= 0.7) com auditoria em <code>HealEvent</code>.</li>
+        <li>Correção versionada via <code>git worktree</code> em branch <code>autoheal/...</code>, alterando apenas <code>selectors.yml</code> com commit semântico e PR opcional.</li>
+        <li>Painel operacional em Angular + TypeScript com acompanhamento ao vivo via Server-Sent Events (SSE).</li>
+        <li>Docker Compose, GitHub Actions CI e 49 testes automatizados (JUnit 5, Mockito, JaCoCo e Jasmine).</li>
+      </ul>
+      <a href="https://github.com/ValeItalo/legacy-automation-auto-heal"><strong>Ver projeto e documentação →</strong></a>
+    </td>
+  </tr>
+</table>
+
 ### Foody Order Tracker - Rastreamento de pedidos (2026)
 
 <table>
@@ -99,7 +124,7 @@ Desenvolvimento, sustentação e automação de sistemas corporativos: microsser
 | Dados | SQL Server, MySQL, MongoDB, SQLite |
 | Testes e qualidade | JUnit, Mockito, testes de integração, JaCoCo, SpotBugs |
 | DevOps | Git, GitLab CI/CD, Docker, Rancher, Harbor, Linux |
-| Automação | Selenium, Camunda Modeler (BPMN) |
+| Automação | Playwright, Selenium, RPA, Camunda Modeler (BPMN) |
 | Tecnologias complementares | React, Vite, Material UI |
 
 ## 🌱 Aprendizado contínuo
